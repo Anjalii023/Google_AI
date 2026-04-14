@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed": "#f5f3ff",
+                    "surface-container-low": "#f5f3ff",
+                    "on-tertiary-fixed-variant": "#6900b3",
+                    "surface-variant": "#e9e3ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#4c1d95",
+                    "outline": "#7c7289",
+                    "surface-container-high": "#ede9fe",
+                    "tertiary": "#842bd2",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error-container": "#93000a",
+                    "secondary": "#a855f7",
+                    "on-primary-fixed": "#002109",
+                    "on-surface": "#1a1625",
+                    "surface-tint": "#006e2f",
+                    "surface-container-highest": "#ddd6fe",
+                    "on-background": "#1a1625",
+                    "primary-fixed-dim": "#4ae176",
+                    "inverse-on-surface": "#f5f3ff",
+                    "on-secondary-fixed": "#1e1b4b",
+                    "surface-container": "#f8f7ff",
+                    "secondary-fixed-dim": "#c4b5fd",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#e5e1f0",
+                    "surface": "#faf9ff",
+                    "primary-container": "#22c55e",
+                    "on-primary-container": "#004b1e",
+                    "tertiary-container": "#d8b4fe",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#5f00a3",
+                    "surface-bright": "#faf9ff",
+                    "inverse-surface": "#2e2a3d",
+                    "tertiary-fixed-dim": "#ddb7ff",
+                    "background": "#faf9ff",
+                    "primary": "#006e2f",
+                    "outline-variant": "#d1c9db",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#ede9fe",
+                    "primary-fixed": "#6bff8f",
+                    "on-tertiary-fixed": "#2c0051",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#5b21b6",
+                    "on-surface-variant": "#49454f",
+                    "tertiary-fixed": "#f0dbff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex">
+<!-- Sidebar Navigation (Hidden on mobile) -->
+<aside class="hidden md:flex flex-col py-8 h-screen w-64 border-r border-outline-variant/10 bg-violet-50/50 dark:bg-zinc-950/80 backdrop-blur-2xl sticky top-0">
+<div class="px-8 mb-12">
+<h1 class="text-xl font-bold tracking-tighter text-emerald-700">Lumina Fresh</h1>
+<p class="text-xs text-on-surface-variant/60 font-medium">Lavender Calm Edition</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="bg-violet-100/60 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 rounded-full mx-4 my-1 flex items-center px-4 py-3 gap-3 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-sm font-medium">Home</span>
+</a>
+<a class="text-zinc-500 dark:text-zinc-400 mx-4 my-1 flex items-center px-4 py-3 gap-3 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-sm font-medium">Log</span>
+</a>
+<a class="text-zinc-500 dark:text-zinc-400 mx-4 my-1 flex items-center px-4 py-3 gap-3 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-sm font-medium">Stats</span>
+</a>
+<a class="text-zinc-500 dark:text-zinc-400 mx-4 my-1 flex items-center px-4 py-3 gap-3 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-sm font-medium">Plan</span>
+</a>
+<a class="text-zinc-500 dark:text-zinc-400 mx-4 my-1 flex items-center px-4 py-3 gap-3 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-sm font-medium">Profile</span>
+</a>
+</nav>
+<div class="px-8 mt-auto">
+<div class="p-4 rounded-lg bg-secondary-container border border-secondary/10">
+<p class="text-xs font-semibold text-secondary">Pro Plan Active</p>
+<p class="text-[10px] text-on-surface-variant">Renewal in 12 days</p>
+</div>
+</div>
+</aside>
+<main class="flex-1 overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-50 bg-surface/70 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="md:hidden text-2xl font-bold text-emerald-800 dark:text-emerald-200">Lumina Fresh</span>
+<div class="hidden md:block">
+<h2 class="text-on-surface font-headline font-bold text-2xl tracking-tight">Good morning, Alex</h2>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full text-zinc-500 hover:bg-violet-100/50 transition-all active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full text-zinc-500 hover:bg-violet-100/50 transition-all active:scale-95">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden ml-2 ring-2 ring-secondary/20">
+<img class="w-full h-full object-cover" data-alt="portrait of a young man with a friendly smile, clean aesthetic, natural soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQpApcE3HUvIWWMcrieYC_dIK_-QqFCTDRHG5SS90F66dguPB7DFuUm-UeMQST40mGRILyRlSmFE5vaBHp6rm3kInygfnx50TDii3At1GC2xujc7qmWShY5MQy4ebGVLNfTcGcOLujrC0_wqhe0q9-c-1xAkWhX0jH4kyIhwxrXURdRCiL1Z8MOaetVNY0xvLo1p2QnJcCtiCQqdx3KJQ1cfTn3GC4Qm7lAqx6VzP9RvZkaacGm-BulKgTX3qK1P4xux5EaC5ByXs"/>
+</div>
+</div>
+</div>
+</header>
+<div class="max-w-7xl mx-auto px-8 py-8 space-y-12">
+<!-- Hero Section: Calorie Ring & Main Stats -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Central Calorie Ring (Mint Primary, Violet Accents) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-8 rounded-lg flex flex-col items-center justify-center relative shadow-xl shadow-violet-900/5 min-h-[400px]">
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Custom SVG Donut -->
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-violet-50" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="24"></circle>
+<circle class="text-primary-container" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="242" stroke-linecap="round" stroke-width="24"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="text-4xl font-extrabold text-on-surface tracking-tighter">1,482</span>
+<span class="text-sm font-medium text-on-surface-variant/60">kcal remaining</span>
+</div>
+</div>
+<div class="grid grid-cols-3 w-full gap-4 mt-8">
+<div class="text-center">
+<p class="text-xs font-semibold text-secondary uppercase tracking-widest mb-1">Protein</p>
+<p class="text-lg font-bold text-on-surface">64<span class="text-[10px] text-zinc-400 font-normal ml-1">/120g</span></p>
+</div>
+<div class="text-center border-x border-outline-variant/20">
+<p class="text-xs font-semibold text-secondary uppercase tracking-widest mb-1">Carbs</p>
+<p class="text-lg font-bold text-on-surface">182<span class="text-[10px] text-zinc-400 font-normal ml-1">/250g</span></p>
+</div>
+<div class="text-center">
+<p class="text-xs font-semibold text-secondary uppercase tracking-widest mb-1">Fat</p>
+<p class="text-lg font-bold text-on-surface">42<span class="text-[10px] text-zinc-400 font-normal ml-1">/70g</span></p>
+</div>
+</div>
+</div>
+<!-- Secondary Trackers (Activity & Hydration) -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Activity Tracker with Lavender Highlights -->
+<div class="bg-violet-50/40 p-8 rounded-lg flex-1 border border-violet-100">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-xl font-bold text-on-surface tracking-tight">Daily Activity</h3>
+<span class="text-sm font-medium text-secondary">82% Daily Goal</span>
+</div>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="font-medium text-on-surface-variant">Steps</span>
+<span class="font-bold">8,241 / 10,000</span>
+</div>
+<div class="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-400 rounded-full w-[82%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="font-medium text-on-surface-variant">Exercise</span>
+<span class="font-bold">24 / 45 min</span>
+</div>
+<div class="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full w-[53%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-primary/90 p-6 rounded-lg text-white relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-3xl mb-4">water_drop</span>
+<h4 class="text-lg font-bold">Hydration</h4>
+<p class="text-3xl font-black mt-2">1.8 <span class="text-base font-medium opacity-70">Liters</span></p>
+<p class="text-xs mt-1 opacity-60">Goal: 3.0 Liters</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">opacity</span>
+</div>
+</div>
+<div class="bg-secondary p-6 rounded-lg text-white flex flex-col justify-center relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-white text-3xl mb-4">bedtime</span>
+<h4 class="text-lg font-bold">Sleep Quality</h4>
+<p class="text-3xl font-black mt-2">7h 42m</p>
+<p class="text-xs mt-1 font-semibold opacity-80">Deep sleep +12%</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">nights_stay</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Meal Logs Summary -->
+<section class="space-y-6">
+<div class="flex items-end justify-between">
+<div>
+<h3 class="text-2xl font-bold text-on-surface tracking-tight">Today's Meals</h3>
+<p class="text-on-surface-variant/60 text-sm">3 of 4 logs completed</p>
+</div>
+<button class="text-secondary font-bold text-sm flex items-center gap-1 hover:underline">
+                        View Detailed Log <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Breakfast Card -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-violet-50 p-2 rounded-xl">
+<span class="material-symbols-outlined text-secondary" data-weight="fill">sunny</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant/40">08:30 AM</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-1">Breakfast</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1 mb-4">Avocado Toast, Poached Eggs, Coffee</p>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/10">
+<span class="text-xl font-bold text-on-surface">420 <span class="text-xs font-normal text-on-surface-variant">kcal</span></span>
+<button class="p-1 text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+<!-- Lunch Card -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-emerald-50 p-2 rounded-xl">
+<span class="material-symbols-outlined text-emerald-600" data-weight="fill">wb_sunny</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant/40">12:45 PM</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-1">Lunch</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1 mb-4">Quinoa Salad with Grilled Salmon</p>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/10">
+<span class="text-xl font-bold text-on-surface">580 <span class="text-xs font-normal text-on-surface-variant">kcal</span></span>
+<button class="p-1 text-on-surface-variant hover:text-emerald-600 transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+<!-- Dinner (Action Card) -->
+<div class="bg-secondary/5 p-6 rounded-lg border-2 border-dashed border-secondary/20 flex flex-col items-center justify-center text-center group cursor-pointer hover:bg-secondary/10 transition-all">
+<div class="w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</div>
+<h4 class="text-lg font-bold text-secondary mb-1">Log Dinner</h4>
+<p class="text-sm text-secondary/60">Estimated goal: 650 kcal</p>
+</div>
+</div>
+</section>
+<!-- Featured Recipe / Suggestion -->
+<section class="bg-inverse-surface rounded-lg overflow-hidden relative min-h-[300px] flex flex-col justify-center px-12 py-12">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="overhead shot of a vibrant healthy salad bowl with fresh greens and seeds on a dark textured background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApqiGU7KsYp61a20n80QA3UGqQueYrTnjzJg3MknfcS53JNKPC4JiurOgLM2I2T_vpEVV6_yQPlbhP9SJxr9HapypLcFytPqIEaHFGITp7kztCeum18p0XFaU5AU2qV0gmgyBKJn-gGfOwJgnzIiYpxcEcvbGKMYmIj70bGtm4-F5H40YqqaKiHZoLcqr3YcmNTj4ZlLJgFAhnERJBNm5oQhEH75gsREqyZC_ohwGZq-YuQ9z76jccF1EZOVKl38RfXGFO2mSljJw"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/80 to-transparent"></div>
+<div class="relative z-10 max-w-md">
+<span class="bg-secondary px-3 py-1 rounded-full text-[10px] font-bold text-white uppercase tracking-wider mb-4 inline-block">Recommended for Dinner</span>
+<h3 class="text-3xl font-extrabold text-inverse-on-surface mb-4 leading-tight">Mediterranean Quinoa &amp; Roasted Veggie Bowl</h3>
+<p class="text-inverse-on-surface/70 mb-8">A protein-packed, low-sodium option that perfectly fits your remaining macros for today.</p>
+<div class="flex gap-4">
+<button class="bg-secondary text-white px-6 py-3 rounded-full font-bold text-sm hover:scale-95 transition-transform shadow-lg shadow-secondary/20">Get Recipe</button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-6 py-3 rounded-full font-bold text-sm hover:bg-white/20 transition-colors">Save for Later</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Spacer for mobile nav -->
+<div class="h-24 md:hidden"></div>
+</main>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 glass-nav bg-violet-50/90 dark:bg-zinc-950/90 py-3 px-6 flex justify-between items-center z-[100] rounded-t-3xl shadow-2xl">
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-weight="fill">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-[10px] font-medium">Log</span>
+</button>
+<button class="bg-secondary text-white w-14 h-14 rounded-2xl flex items-center justify-center -mt-10 shadow-lg shadow-secondary/30 border-4 border-surface">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-[10px] font-medium">Stats</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</nav>
+</body></html>

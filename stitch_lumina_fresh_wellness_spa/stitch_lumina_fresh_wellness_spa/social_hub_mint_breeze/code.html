@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Social Hub | Lumina Fresh</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#27332d",
+                    "outline-variant": "#bccbb9",
+                    "secondary-fixed-dim": "#89ceff",
+                    "primary-container": "#22c55e",
+                    "on-tertiary-fixed-variant": "#6900b3",
+                    "on-primary-fixed-variant": "#005321",
+                    "secondary-fixed": "#c9e6ff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f0fdf4",
+                    "on-tertiary-container": "#5f00a3",
+                    "surface-container-highest": "#d9e6dd",
+                    "inverse-primary": "#4ae176",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#006e2f",
+                    "outline": "#6d7b6c",
+                    "tertiary": "#842bd2",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#131e19",
+                    "on-tertiary-fixed": "#2c0051",
+                    "surface-container-low": "#eaf7ee",
+                    "on-secondary-container": "#004666",
+                    "inverse-on-surface": "#e7f4eb",
+                    "primary-fixed": "#6bff8f",
+                    "tertiary-container": "#cb94ff",
+                    "secondary-container": "#39b8fd",
+                    "primary": "#006e2f",
+                    "on-background": "#131e19",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#f0dbff",
+                    "primary-fixed-dim": "#4ae176",
+                    "on-error-container": "#93000a",
+                    "surface": "#f0fdf4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#002109",
+                    "on-primary-container": "#004b1e",
+                    "tertiary-fixed-dim": "#ddb7ff",
+                    "surface-container-high": "#deebe3",
+                    "surface-container": "#e4f1e8",
+                    "background": "#f0fdf4",
+                    "on-secondary-fixed": "#001e2f",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#3d4a3d",
+                    "surface-dim": "#d0ddd5",
+                    "surface-variant": "#d9e6dd",
+                    "on-secondary-fixed-variant": "#004c6e",
+                    "secondary": "#006591"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-emerald-950/70 backdrop-blur-xl bg-emerald-50/50 dark:bg-emerald-900/20">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-emerald-800 bg-clip-text text-transparent font-['Plus_Jakarta_Sans'] tracking-tight">
+                Lumina Fresh
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-emerald-700 dark:text-emerald-300 font-semibold font-['Plus_Jakarta_Sans'] tracking-tight" href="#">Social</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:bg-emerald-100/50 dark:hover:bg-emerald-800/50 transition-colors px-3 py-1 rounded-full font-['Plus_Jakarta_Sans'] tracking-tight" href="#">Activity</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:bg-emerald-100/50 dark:hover:bg-emerald-800/50 transition-colors px-3 py-1 rounded-full font-['Plus_Jakarta_Sans'] tracking-tight" href="#">Shopping</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100/50 rounded-full transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100/50 rounded-full transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</nav>
+<div class="flex pt-20 pb-24 md:pb-0 min-h-screen">
+<!-- SideNavBar (Desktop Only) -->
+<aside class="hidden md:flex flex-col h-screen sticky top-0 w-72 p-6 gap-2 bg-emerald-50 dark:bg-emerald-950 rounded-r-[24px] shadow-2xl shadow-emerald-900/5 tonal-shift via surface-container-low">
+<div class="mb-8 px-2">
+<h2 class="text-xl font-extrabold text-emerald-800 dark:text-emerald-200">Welcome back</h2>
+<p class="text-sm text-emerald-900/50 dark:text-emerald-100/50">Deep breaths, Lumina awaits.</p>
+</div>
+<div class="flex flex-col gap-1 overflow-y-auto pr-2">
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900/50 dark:text-emerald-100/50 hover:translate-x-1 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">grid_view</span> Dashboard
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-emerald-800 text-emerald-700 dark:text-emerald-100 rounded-2xl shadow-sm font-['Plus_Jakarta_Sans'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">group</span> Social
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900/50 dark:text-emerald-100/50 hover:translate-x-1 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">military_tech</span> Achievements
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900/50 dark:text-emerald-100/50 hover:translate-x-1 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">fitness_center</span> Activity
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900/50 dark:text-emerald-100/50 hover:translate-x-1 transition-all duration-300 font-['Plus_Jakarta_Sans'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">self_improvement</span> Mindfulness
+                </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-6 md:px-12 py-8 max-w-6xl mx-auto">
+<!-- Hero Header -->
+<header class="mb-12">
+<h1 class="text-5xl font-extrabold tracking-tighter text-on-surface mb-2">Social Hub</h1>
+<p class="text-on-surface-variant text-lg">Connect, breathe, and grow with your community.</p>
+</header>
+<!-- Bento Grid Social Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Inspiration Quote (Bento Large) -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-lg bg-emerald-900 h-[400px] flex items-end p-10 shadow-lg">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-60 transition-transform duration-700 group-hover:scale-105" data-alt="misty forest at dawn with soft sunlight filtering through ancient cedar trees creating a peaceful ethereal atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmydfnLDsA5rtLdVlRRaEu5hYjWuRijBe5Hzil9gDbB6ylfupQvKwSe9n7Jn-_RrcRERARVMZYdb70tG5_0LBd_GN85SVKjFpqnpqWOPZ0eAKoo_T-wozWf6iuxuguaPHDj_G1Ez-buzMNXr_oCd_amvjjVZpb9cSZm4mQbspyMWtAHZycAt-8g9jk68PEESuKEBc31N8n0j2tGx6YoV1YvJ4gI7VGR6vlTw1ciCIz0dRSYU2OSeuoxfXd6rGAhBRAUiChzyTtkSE"/>
+<div class="relative z-10 max-w-lg">
+<span class="inline-block px-4 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-bold uppercase tracking-widest mb-6">Daily Inspiration</span>
+<blockquote class="text-3xl md:text-4xl font-bold text-white leading-tight mb-4">
+                            "The soul always knows what to do to heal itself. The challenge is to silence the mind."
+                        </blockquote>
+<cite class="text-emerald-100 font-medium not-italic">— Caroline Myss</cite>
+</div>
+</div>
+<!-- Leaderboard (Bento Tall) -->
+<div class="md:col-span-4 glass-card rounded-lg p-8 shadow-sm border border-white/20">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Top Guides</h3>
+<span class="material-symbols-outlined text-primary">military_tech</span>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="portrait of a serene woman with natural lighting and a soft blurred green background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ9bguZclL2BfzDEdxGCAAcYRpTfXJLMrzCsic3X9sW2iUgJ74c7Qfeh1lcY4MkpOCdlaWkzeEbaShKrh__Xd45ezF1_n_VMcIyZSpqopZTTulbBZTuW1T9Ey9-lMxsODFdAElPLURtud8CeHBfmZ_MVCjkQAmtiLqO-pnknBtQmuwHdCRrYjyOPoiSgxBbBgk5XDVBXiUudexdZsUP00vd_8MiH72MUvgK3yZR_EikGi9oxhxwqpIVBAYaGAn3Vd7SrQH05IabLA"/>
+<span class="absolute -bottom-1 -right-1 bg-yellow-400 text-[10px] font-bold px-1.5 rounded-full border-2 border-white">1</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Elena Moss</p>
+<p class="text-xs text-on-surface-variant">12,450 XP • Zen Master</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="headshot of a man smiling warmly with soft afternoon sun on his face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-QBp_q-fLrmT__oul0qPo0JJ6X0Vd2tonqUYnxN9r6jUzy4dD_Wduh92AHrok0fFzFEfL1TedNOC-6GOM11DqZo3SCFdyqUkx5AeZWbdikbgnefQyhPZN4BJngFlIszvAdsY5ivw2b4lvxf2IXN0Zv5O9CVPwUzfjthDzWdwWsQfOQ2rGmayl0LZvgqM_Wjqe1mNz0c9JGFfnPoy5OrjjwSZjVu_XlAnpfpdRlS5uyaZZdlQfI_WxniwzHJPD24l1fDaN1vy1H7o"/>
+<span class="absolute -bottom-1 -right-1 bg-slate-300 text-[10px] font-bold px-1.5 rounded-full border-2 border-white">2</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Marcus Chen</p>
+<p class="text-xs text-on-surface-variant">11,200 XP • Forest Walker</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="close up of a professional woman looking calm and confident in a bright office space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnw57y9YFMfsCy3WmaoxkAugGunTIi2XqhCMjVS1Vg6CH2BB7PR9aVi8sWgo7xLqHs8EaJI7FF3q7mVut5O5ddWeZHk2xULrQAUQ2BHbyw-Wb9PlwY20ucx5DdtAk9W1U9vn6O_lqB6ac9ayO2ApRGonsir-glz05PBaddr28BKz-5QnVUJ_faB6QGub1w86f2MeKhW_yiD37rSoBSa-sNqILWHt8zc5suu-eThS2wyiOThDoEEqwCsPLcpAlT8AeYHIqrYkpE-8M"/>
+<span class="absolute -bottom-1 -right-1 bg-amber-600 text-[10px] font-bold px-1.5 rounded-full border-2 border-white text-white">3</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Sarah Jenkins</p>
+<p class="text-xs text-on-surface-variant">9,800 XP • Morning Lark</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 rounded-full bg-surface-container-high text-primary font-bold text-sm hover:bg-emerald-100 transition-colors">
+                        View Full Ranking
+                    </button>
+</div>
+<!-- Social Feed (Asymmetric Layout) -->
+<div class="md:col-span-12 mt-4">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-bold tracking-tight">Activity Feed</h3>
+<div class="flex gap-2">
+<span class="px-4 py-1.5 bg-primary text-white text-sm font-semibold rounded-full cursor-pointer">Global</span>
+<span class="px-4 py-1.5 bg-surface-container-high text-on-surface-variant text-sm font-semibold rounded-full cursor-pointer">Friends</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Feed Item 1 -->
+<div class="glass-card rounded-lg p-6 shadow-sm flex flex-col gap-4 border border-white/20">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full" data-alt="profile photo of a cheerful young man with short beard outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfjykl9vqFFpH-2zGsPJCUC8MoDihOWnsJSVBBLrdiMFumw7PPHJlNHXQA80q7jPFbPNr0ePsKoL5BQHgUan0LDfLRpJ99SIjrRNEYFIVDt1_FvOn27xVwCG5UZiJRPouhdiSrhlHI4ff4WlMup6Ox09YEW1XgMkE7UCC0_2ZOBxp15N_sUDJrfYtnljZm6Tq4T44db-e9oUA_8LdbB8eQz6hVuJSWpzbd1pxpFXRkeFShX1aWx1NAYFphd8hkQiYf7utFjtIRuvI"/>
+<div>
+<p class="font-bold text-sm">David Rivers</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">2 HOURS AGO</p>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-sm">Just completed a 20-minute morning meditation. The clarity I feel is unmatched today. Highly recommend the 'Sunrise Breath' session!</p>
+<img class="w-full h-48 object-cover rounded-lg" data-alt="a minimalist workspace with a notebook, a glass of water, and a small green plant in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY_FTsMIf4jOiiwSnzv_lUcF-xsPcoQk_5vIIEAbPIz3nQ9XqwYSA0pykdBKgHrJFqoiJuxnhA_5WeCZ6jclPPR4TmXFA9yCfyLMCmaIuvck5T7Rb0nGMh9V4YEeRUedQnwCqm_fJx-mI_VZDmJJuE3JIR-87TvktUAujwq3DyGKP9uX4qVhvCiDYh0cr8ENPQGALIkFTnXJVr8cRl3X5ELPOHwyVDWEfofW95QwZ2mELuAwMmT_vsw1Dx6jrQgaNEq8yzsS9G1bU"/>
+<div class="flex items-center gap-6 mt-2">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="text-xs font-bold">24</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="text-xs font-bold">5</span>
+</button>
+</div>
+</div>
+<!-- Feed Item 2 (Asymmetric shift) -->
+<div class="glass-card rounded-lg p-6 shadow-sm flex flex-col gap-4 border border-white/20 md:mt-12">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full" data-alt="portrait of a young woman with a thoughtful expression in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZtjLbXwH4Hf-N6QWmhlFawJP3VT1bdXf7O18J1w9MYkNtqWq0bfPB-uG0XN7h3cxz0pFXBTMjo-8O5nJPbFGTXt7vqZdcZ4j0rqEfIKQM7zxd1tz8BipRH9qaWRAEKQZ-LXj4Mxnx6RnPS4sYCtQauQ8kKVx3Wh4FJMIAd1k9vgBm7uANRW2-ngyb137sxKh9iVqzVMTYOQDaRWm2CLfWUxF-ljcPSvqgZYP7jPZ5s4CU1aE9ed1d5_IXNHjDkDPNCYFyTCumdEk"/>
+<div>
+<p class="font-bold text-sm">Amara Okafor</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">5 HOURS AGO</p>
+</div>
+</div>
+<div class="bg-primary/5 p-4 rounded-lg border-l-4 border-primary">
+<p class="text-primary font-bold text-sm">New Achievement Unlocked!</p>
+<p class="text-on-surface-variant text-sm mt-1">Amara reached a 30-day hydration streak. 💧</p>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-sm">It's been a journey but I finally hit 30 days of drinking 3L daily. Feeling so much more energetic!</p>
+<div class="flex items-center gap-6 mt-2">
+<button class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="text-xs font-bold">142</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="text-xs font-bold">18</span>
+</button>
+</div>
+</div>
+<!-- Feed Item 3 -->
+<div class="glass-card rounded-lg p-6 shadow-sm flex flex-col gap-4 border border-white/20">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full" data-alt="photo of a bearded man looking away from camera with a relaxed natural look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxgEUUl_MlJtdUrJSsh0nAwdC3lUGDW8mgdX_8kfXpy-0JIe3M6ZU_-4iBHMVXaDPd3IOTqmAhNQ4xlT3jhLvUkQC9IsEy_R6Bza2SEtjJfBsr3MJafvdmWryVXEUJ7E2Ydn9oEh-pZ6Z_amG3Urco_IwVC_1o5PXwwMDshGB91wNLUuk0ILAqpF0Vb1FBBVtEaBxRXPSgVDwR-eKqk2apy4P73PR5KZaD9HIZSk4Ziq9dWOuU2HniYEDUubSwFRsDPvi2vTOiHjQ"/>
+<div>
+<p class="font-bold text-sm">Leo Vance</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">YESTERDAY</p>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-sm">Found this incredible trail today. Sometimes the best connection is with the earth beneath your feet. #Mindfulness #Nature</p>
+<img class="w-full h-48 object-cover rounded-lg" data-alt="sunlight streaming through a dense canopy of lush green forest trees in a tranquil setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJyGM7bjHh82VXPwC0K72HQ93RKi2RwXWDURF0P1L1x6QjausFNbo1CMd-3i_DcHDbp_Z985aMa9MBS96Uk3zDk4XDecAycbEr1rzk9dcuoiqQqKDhhVF15SNT3fNo8kt34v_lihFUTqT5ABOGw9y0gWkvBL3v3WJg5A8YVhMAkKVUrrmKgrtRSJuDKrtPmkdW2k4jMvlZ6R1H9ZYRFvOp7-JMUW-kL7f-yZ5IT8SDWwaee-OMNo8WJIr66QHsElO7v-GwLzEQU8A"/>
+<div class="flex items-center gap-6 mt-2">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="text-xs font-bold">89</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">chat_bubble</span>
+<span class="text-xs font-bold">12</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/70 dark:bg-emerald-950/70 backdrop-blur-2xl rounded-t-[32px] border-t border-white/20 shadow-[0_-10px_40px_rgba(0,0,0,0.04)] z-50">
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-emerald-100/40 hover:text-emerald-600 transition-all" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-emerald-100/40 hover:text-emerald-600 transition-all" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Awards</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-800 text-emerald-800 dark:text-emerald-100 rounded-full w-14 h-14 scale-110 shadow-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">diversity_1</span>
+<span class="hidden">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-emerald-100/40 hover:text-emerald-600 transition-all" href="#">
+<span class="material-symbols-outlined">bolt</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-emerald-100/40 hover:text-emerald-600 transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

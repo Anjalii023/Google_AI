@@ -1,0 +1,82 @@
+# LUMINA FRESH: Agents.md (Technical Workflow & Module Definition)
+
+## 🌿 Project Overview
+**Lumina Fresh** is a high-fidelity Wellness SPA (Single Page Application) designed with a "Pastel Wellness" aesthetic. The application uses a state-managed modular architecture to deliver a seamless, breathable user experience across 12 distinct functional modules.
+
+---
+
+## 🏗️ Core Architecture: State-Driven SPA
+The application operates as a single-page interface where a global `currentModule` state variable dictates which functional component is rendered. 
+
+*   **Global Navigation:** A fixed sidebar (Desktop) or bottom bar (Mobile) provides instant access to the five primary hubs: Home, Log, Stats, Plan, and Profile.
+*   **Theme Engine:** A centralized CSS variable system manages the primary colors:
+    *   `--color-primary`: Lavender Calm (#A855F7)
+    *   `--color-secondary`: Mint Mist (#F0FDF4)
+    *   `--color-accent-1`: Sky Breath (#0EA5E9)
+    *   `--color-accent-2`: Honey Glow (#F59E0B)
+*   **Data Persistence:** All user interactions (logs, preferences, meal plans) are serialized to `localStorage` for cross-session persistence.
+
+---
+
+## 🧩 Module-Wise Workflow Definitions
+
+### 1. Onboarding Module (`ONBOARDING`)
+*   **Workflow:** User enters -> 3-step carousel (Welcome -> Goal Setting -> Preference Selection) -> Sets global user profile.
+*   **Key Logic:** Captures user goals (Shred, Beast, Zap, Zen) to filter recipe and workout recommendations in other modules.
+*   **Transition:** On "Continue" at Step 3, sets `onboarded: true` and redirects to `DASHBOARD`.
+
+### 2. Dashboard Module (`DASHBOARD`)
+*   **Workflow:** Displays real-time status: Greeting (Time-based) -> Calorie Ring -> Daily Log Summary -> Recommended Dinner.
+*   **Data Integration:** Pulls daily totals from the `LOG` module and compares against goals set in `ONBOARDING`.
+*   **Interaction:** Clicking "Log Dinner" or "Get Recipe" deep-links to the respective modules.
+
+### 3. Food Logger Module (`FOOD_LOG`)
+*   **Workflow:** Search bar/Category filters -> Selection grid -> Detail view with "Log Food" action.
+*   **Logic:** Updates `localStorage.dailyLogs` and triggers a "Bounce" animation on the UI to confirm successful entry.
+*   **Components:** Search bar, Category pills (Breakfast, Greens, etc.), Food item cards.
+
+### 4. Swap Engine Module (`SWAP_ENGINE`)
+*   **Workflow:** Analyzes current food logs -> Recommends "Better Bites" -> Interactive "Swap" button.
+*   **Calculation:** `Current_Calories - Alternative_Calories = Potential_Savings`.
+*   **UI:** Side-by-side comparison cards with a clear calorie savings badge.
+
+### 5. Stats & Insights Module (`STATS`)
+*   **Workflow:** Fetches historical data -> Renders 3 visual components:
+    1.  **Macro Donut:** Protein/Carbs/Fats distribution.
+    2.  **Weekly Vitality:** 7-day bar chart of calorie burn vs. intake.
+    3.  **Hall of Achievements:** Grid of earned medals based on streak logic.
+*   **Tooling:** Powered by Chart.js with custom Lumina pastel datasets.
+
+### 6. Meal Planner Module (`PLANNER`)
+*   **Workflow:** Horizontal 7-day calendar -> Click day -> Dropdown meal slots (Breakfast, Lunch, Dinner, Snack).
+*   **Automation:** "Generate Full List" button compiles all ingredients from the week's plan into the `SHOPPING` module.
+
+### 7. Shopping List Module (`SHOPPING`)
+*   **Workflow:** Categorized list (Produce, Protein, Pantry) -> Checkbox interactions -> "Add Item" manual entry.
+*   **Logic:** Syncs with the `PLANNER`. Checked items are visually struck through and moved to the bottom of their section.
+
+### 8. Social Hub Module (`SOCIAL`)
+*   **Workflow:** Community leaderboard -> Activity feed -> Daily Inspiration quote cards.
+*   **Interaction:** "Like" (Heart icon) and "Comment" interactions on feed items.
+*   **Logic:** Mock community data updated via a simulated sync interval.
+
+### 9. Activity Tracker Module (`ACTIVITY`)
+*   **Workflow:** Step counter ring -> Calorie Logic breakdown -> "Start New Workout" modal.
+*   **Calculation:** Integrates `activeBurn` from simulated sensors to adjust the `remaining` calorie budget on the Dashboard.
+
+### 10. Profile & Settings Module (`PROFILE`)
+*   **Workflow:** Bio management -> Goal re-selection -> Integration toggles (Apple Health, Strava).
+*   **Theme Toggle:** Real-time switching between "Light" and "Dark" variants of the Lumina Fresh palette.
+
+### 11. Recipe Library (`RECIPE`)
+*   **Workflow:** HD card grid -> Click to expand -> Modal overlay with ingredients, steps, and "Log to Meal Plan" button.
+
+### 12. Mindfulness Module (`ZEN`)
+*   **Workflow:** Timer-based breathing/meditation sessions -> Updates "Zen Master" achievement progress in the `STATS` module.
+
+---
+
+## 🛠️ Technical Implementation Notes
+*   **Tailwind:** Use `rounded-3xl` (24px) for all primary containers to maintain the "Fresh" feel.
+*   **Glassmorphism:** Apply `bg-white/70 backdrop-blur-xl` to all navigation and overlay elements.
+*   **Accessibility:** Ensure all text passes WCAG contrast ratios, even within the pastel palette.

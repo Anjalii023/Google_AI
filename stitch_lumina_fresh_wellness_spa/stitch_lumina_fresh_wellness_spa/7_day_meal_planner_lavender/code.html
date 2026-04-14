@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed": "#c9e6ff",
+                    "surface-container-low": "#f5f3ff", /* Changed to light lavender tint */
+                    "on-tertiary-fixed-variant": "#6900b3",
+                    "surface-variant": "#e2e8f0",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#004666",
+                    "outline": "#6d7b6c",
+                    "surface-container-high": "#ede9fe", /* Lavender tint */
+                    "tertiary": "#842bd2",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006591",
+                    "on-primary-fixed": "#002109",
+                    "on-surface": "#131e19",
+                    "surface-tint": "#006e2f",
+                    "surface-container-highest": "#ddd6fe", /* Lavender tint */
+                    "on-background": "#131e19",
+                    "primary-fixed-dim": "#4ae176",
+                    "inverse-on-surface": "#e7f4eb",
+                    "on-secondary-fixed": "#001e2f",
+                    "surface-container": "#f3f0ff", /* Lavender tint */
+                    "secondary-fixed-dim": "#89ceff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#d0ddd5",
+                    "surface": "#f9f8ff", /* Soft lavender background tint */
+                    "primary-container": "#22c55e",
+                    "on-primary-container": "#004b1e",
+                    "tertiary-container": "#a855f7", /* Lavender Accent */
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-bright": "#f9f8ff",
+                    "inverse-surface": "#27332d",
+                    "tertiary-fixed-dim": "#ddb7ff",
+                    "background": "#f9f8ff",
+                    "primary": "#006e2f",
+                    "outline-variant": "#bccbb9",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#a855f7", /* Lavender Accent */
+                    "primary-fixed": "#6bff8f",
+                    "on-tertiary-fixed": "#2c0051",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#004c6e",
+                    "on-surface-variant": "#4b5563",
+                    "tertiary-fixed": "#f0dbff",
+                    "lavender": {
+                        "50": "#f5f3ff",
+                        "100": "#ede9fe",
+                        "200": "#ddd6fe",
+                        "500": "#a855f7",
+                        "600": "#9333ea",
+                        "700": "#7e22ce"
+                    }
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden md:flex flex-col py-8 h-screen w-64 border-r border-lavender-100/50 bg-emerald-50/40 dark:bg-zinc-950/80 backdrop-blur-2xl sticky top-0">
+<div class="px-8 mb-12">
+<h1 class="text-xl font-bold tracking-tighter text-emerald-700">Lumina Fresh</h1>
+<p class="text-xs text-lavender-500 font-bold uppercase tracking-widest">Lavender Calm</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-zinc-500 dark:text-zinc-400 mx-4 my-1 px-4 py-3 hover:bg-lavender-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-medium text-sm">Home</span>
+</a>
+<a class="flex items-center gap-3 text-zinc-500 dark:text-zinc-400 mx-4 my-1 px-4 py-3 hover:bg-lavender-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-medium text-sm">Log</span>
+</a>
+<a class="flex items-center gap-3 text-zinc-500 dark:text-zinc-400 mx-4 my-1 px-4 py-3 hover:bg-lavender-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-medium text-sm">Stats</span>
+</a>
+<a class="flex items-center gap-3 bg-lavender-100 text-lavender-700 rounded-full mx-4 my-1 px-4 py-3 shadow-sm" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-medium text-sm">Plan</span>
+</a>
+<a class="flex items-center gap-3 text-zinc-500 dark:text-zinc-400 mx-4 my-1 px-4 py-3 hover:bg-lavender-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-medium text-sm">Profile</span>
+</a>
+</nav>
+</aside>
+<main class="flex-1 min-w-0">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-50 bg-emerald-50/40 dark:bg-zinc-950/70 backdrop-blur-xl border-b border-lavender-100/20">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<h2 class="text-2xl font-bold text-emerald-800 dark:text-emerald-200 tracking-tight">Meal Planner</h2>
+<div class="flex items-center gap-4">
+<button class="p-2 text-lavender-500 hover:bg-lavender-100/50 transition-all rounded-full scale-95 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-lavender-500 hover:bg-lavender-100/50 transition-all rounded-full scale-95 duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<div class="max-w-7xl mx-auto px-8 pb-24">
+<!-- 7-Day Horizontal Calendar -->
+<section class="mt-8">
+<div class="flex items-end justify-between mb-6">
+<div>
+<h3 class="text-2xl font-bold text-on-surface">Weekly Flow</h3>
+<p class="text-on-surface-variant">March 12 - March 18, 2024</p>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-4 no-scrollbar">
+<div class="flex-none w-28 bg-lavender-500 p-6 rounded-lg flex flex-col items-center justify-center text-white shadow-lg shadow-lavender-200 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80">Mon</span>
+<span class="text-3xl font-extrabold">12</span>
+<div class="w-1.5 h-1.5 bg-white rounded-full mt-2"></div>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Tue</span>
+<span class="text-3xl font-extrabold text-on-surface">13</span>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Wed</span>
+<span class="text-3xl font-extrabold text-on-surface">14</span>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Thu</span>
+<span class="text-3xl font-extrabold text-on-surface">15</span>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Fri</span>
+<span class="text-3xl font-extrabold text-on-surface">16</span>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Sat</span>
+<span class="text-3xl font-extrabold text-on-surface">17</span>
+</div>
+<div class="flex-none w-28 bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center border border-lavender-100/50 hover:bg-lavender-50 transition-all cursor-pointer">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Sun</span>
+<span class="text-3xl font-extrabold text-on-surface">18</span>
+</div>
+</div>
+</section>
+<!-- Main Layout: Bento Grid Style -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
+<!-- Daily Meal Dropdowns (Left 2 Columns) -->
+<div class="lg:col-span-2 space-y-6">
+<h4 class="text-xl font-bold px-2 text-on-surface">Monday Schedule</h4>
+<!-- Breakfast -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-all hover:bg-lavender-50/50 border border-lavender-100/20">
+<button class="w-full flex items-center justify-between p-6 text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-lavender-100 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-lavender-500">breakfast_dining</span>
+</div>
+<div>
+<p class="text-xs font-bold text-lavender-500 uppercase tracking-widest">Breakfast</p>
+<p class="text-lg font-semibold">Green Power Smoothie Bowl</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="rounded-lg overflow-hidden h-32 relative">
+<img class="w-full h-full object-cover" data-alt="vibrant green smoothie bowl topped with fresh kiwi slices, hemp seeds, and mint leaves on a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUxTsRUpYOp6kjBFzJ28tIu3a5ucTarMUqqLD-NZihPe3iw8RA5gQPkveXUlw32HRDlEjH_EmEOsWnhUNQWbz0qj-YDD_4OgTi1S5dstlq8xiu_UWXTadhbEUi4Rs9jwOtfQlWbkmM1czNys8k1HFt5_UIUVedp3Ba7_tgjhfcv8bkgRHuRA-KGQ-WTbhxcdWZY6pSAKRyoHEwDPLijGCAl_GfaFWp9nguBcD_BZpq6lEcTm5U3WldhEzu8E1AXOb7OVcotsENSdc"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-sm text-on-surface-variant mb-3">Spinach, banana, spirulina, almond milk, and hemp seeds.</p>
+<div class="flex gap-4">
+<span class="text-xs font-bold py-1 px-3 bg-lavender-100 text-lavender-700 rounded-full">320 kcal</span>
+<span class="text-xs font-bold py-1 px-3 bg-lavender-100 text-lavender-700 rounded-full">12g Protein</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Lunch -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-all hover:bg-lavender-50/50 border border-lavender-100/20">
+<button class="w-full flex items-center justify-between p-6 text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">lunch_dining</span>
+</div>
+<div>
+<p class="text-xs font-bold text-primary uppercase tracking-widest">Lunch</p>
+<p class="text-lg font-semibold">Quinoa &amp; Roasted Veggie Medley</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+</div>
+<!-- Dinner -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-all hover:bg-lavender-50/50 border border-lavender-100/20">
+<button class="w-full flex items-center justify-between p-6 text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-lavender-100 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-lavender-600">dinner_dining</span>
+</div>
+<div>
+<p class="text-xs font-bold text-lavender-600 uppercase tracking-widest">Dinner</p>
+<p class="text-lg font-semibold">Lemon-Herb Baked Salmon</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+</div>
+<!-- Snack -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-all hover:bg-lavender-50/50 border border-lavender-100/20">
+<button class="w-full flex items-center justify-between p-6 text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-variant rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">ios</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Snack</p>
+<p class="text-lg font-semibold">Almonds &amp; Apple Slices</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Shopping List Preview (Right 1 Column) -->
+<div class="space-y-8">
+<div class="bg-lavender-50 rounded-lg p-8 h-full flex flex-col border border-lavender-100">
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-xl font-bold text-on-surface">Shopping List</h4>
+<span class="text-xs font-bold text-lavender-700 bg-lavender-200 px-3 py-1 rounded-full">12 items</span>
+</div>
+<div class="space-y-4 flex-1">
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-300 group-hover:border-lavender-500 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-lavender-500 hidden">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Fresh Spinach (200g)</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-500 flex items-center justify-center bg-lavender-500">
+<span class="material-symbols-outlined text-xs text-on-primary">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant line-through opacity-60">Almond Milk (1L)</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-300 group-hover:border-lavender-500 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-lavender-500 hidden">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Wild Caught Salmon</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-300 group-hover:border-lavender-500 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-lavender-500 hidden">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Quinoa (Bulk)</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-300 group-hover:border-lavender-500 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-lavender-500 hidden">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Lemons (3)</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-lavender-300 group-hover:border-lavender-500 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-lavender-500 hidden">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Fresh Mint Leaves</span>
+</div>
+</div>
+<button class="mt-12 w-full py-4 bg-lavender-500 text-on-primary font-bold rounded-full shadow-lg shadow-lavender-200 hover:scale-[0.98] hover:bg-lavender-600 transition-all">
+                        Generate Full List
+                    </button>
+</div>
+<!-- Quick Nutrition Stats Card -->
+<div class="bg-surface-container-highest rounded-lg p-8 relative overflow-hidden border border-lavender-200">
+<div class="relative z-10">
+<h5 class="font-bold text-on-surface mb-2">Weekly Goal</h5>
+<div class="flex items-end gap-2 mb-6">
+<span class="text-4xl font-extrabold text-lavender-700">85%</span>
+<span class="text-sm text-on-surface-variant pb-1">Efficiency</span>
+</div>
+<div class="w-full bg-lavender-100 h-3 rounded-full overflow-hidden">
+<div class="bg-lavender-500 w-[85%] h-full rounded-full"></div>
+</div>
+<p class="text-xs text-on-surface-variant mt-4 font-medium italic">"Embracing the calm of lavender while fueling your flow."</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-lavender-500/10 rounded-full blur-2xl"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<button class="fixed bottom-8 right-8 md:bottom-12 md:right-12 w-16 h-16 bg-gradient-to-br from-lavender-500 to-lavender-700 text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-95 transition-all z-40">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-lavender-50/90 backdrop-blur-xl border-t border-lavender-100 flex justify-around items-center py-4 px-6 z-50">
+<button class="flex flex-col items-center gap-1 text-zinc-500">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-500">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Log</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-lavender-700">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Plan</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-500">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Stats</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</button>
+</nav>
+</main>
+</body></html>

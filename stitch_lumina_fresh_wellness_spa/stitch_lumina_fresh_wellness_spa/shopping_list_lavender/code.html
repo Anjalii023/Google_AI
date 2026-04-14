@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopping List - Lumina Fresh</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#A855F7", // Lavender Calm
+                    "primary-container": "#F3E8FF",
+                    "on-primary": "#ffffff",
+                    "secondary": "#0EA5E9", // Sky Breath
+                    "secondary-container": "#E0F2FE",
+                    "surface": "#F0FDF4", // Mint Mist
+                    "surface-container": "#E8F5E9",
+                    "surface-container-low": "#F0FDF4",
+                    "on-surface": "#1E293B",
+                    "on-surface-variant": "#64748B",
+                    "outline": "#CBD5E1",
+                    "outline-variant": "#E2E8F0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopNavBar Execution -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl border-b border-primary/10">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent font-['Plus_Jakarta_Sans'] tracking-tight">
+                Lumina Fresh
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface/60 font-semibold hover:text-primary transition-colors px-3 py-1 rounded-lg" href="#">Dashboard</a>
+<a class="text-primary font-bold hover:bg-primary/5 transition-colors px-3 py-1 rounded-lg" href="#">Shopping</a>
+<a class="text-on-surface/60 font-semibold hover:text-primary transition-colors px-3 py-1 rounded-lg" href="#">Activity</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">settings</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 pt-28">
+<!-- Hero Section -->
+<header class="mb-12">
+<h1 class="text-5xl font-extrabold tracking-tight text-on-surface mb-2">Shopping List</h1>
+<p class="text-on-surface-variant text-lg">Organize your weekly essentials for a mindful kitchen.</p>
+</header>
+<!-- Bento Grid Layout for Shopping Categories -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Add Item Input (Glassmorphism) -->
+<div class="md:col-span-12 glass-card rounded-lg p-6 flex items-center gap-4 shadow-sm border border-white/50">
+<div class="flex-grow relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary">add_shopping_cart</span>
+<input class="w-full bg-white border-none rounded-full py-4 pl-12 pr-6 focus:ring-2 focus:ring-primary/20 transition-all shadow-inner" placeholder="Add fresh items to your list..." type="text"/>
+</div>
+<button class="bg-primary text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                    Add Item
+                </button>
+</div>
+<!-- Produce Section -->
+<div class="md:col-span-4 flex flex-col gap-6">
+<div class="glass-card rounded-lg p-8 h-full border border-white/40 shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Produce</h2>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-secondary transition-colors bg-white">
+<span class="material-symbols-outlined text-sm text-secondary hidden">check</span>
+</div>
+<span class="text-on-surface font-medium">Organic Baby Spinach</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-secondary flex items-center justify-center bg-secondary/10">
+<span class="material-symbols-outlined text-sm text-secondary" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-on-surface-variant/50 font-medium line-through">Hass Avocados (3x)</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-secondary transition-colors bg-white">
+<span class="material-symbols-outlined text-sm text-secondary hidden">check</span>
+</div>
+<span class="text-on-surface font-medium">Blueberries</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-secondary transition-colors bg-white">
+<span class="material-symbols-outlined text-sm text-secondary hidden">check</span>
+</div>
+<span class="text-on-surface font-medium">Sweet Potatoes</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Protein & Pantry -->
+<div class="md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Protein Card -->
+<div class="bg-white rounded-lg p-8 shadow-sm border border-outline-variant">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-2xl bg-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">set_meal</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Protein</h2>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-primary transition-colors"></div>
+<span class="text-on-surface font-medium">Wild Caught Salmon</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-primary transition-colors"></div>
+<span class="text-on-surface font-medium">Greek Yogurt (Plain)</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-primary transition-colors"></div>
+<span class="text-on-surface font-medium">Organic Tofu</span>
+</li>
+</ul>
+</div>
+<!-- Pantry Card -->
+<div class="bg-surface-container rounded-lg p-8 shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">kitchen</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Pantry</h2>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-primary transition-colors bg-white"></div>
+<span class="text-on-surface font-medium">Almond Flour</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-primary flex items-center justify-center bg-primary/10">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-on-surface-variant/50 font-medium line-through">Olive Oil</span>
+</li>
+<li class="flex items-center gap-4 group cursor-pointer">
+<div class="w-6 h-6 rounded-md border-2 border-outline flex items-center justify-center group-hover:border-primary transition-colors bg-white"></div>
+<span class="text-on-surface font-medium">Quinoa</span>
+</li>
+</ul>
+</div>
+<!-- Featured Recipe -->
+<div class="md:col-span-2 relative h-48 rounded-lg overflow-hidden group shadow-md">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of vibrant fresh vegetables including bell peppers, tomatoes, and herbs arranged artistically on a light wooden table with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28zW_96_Vs361PxSRX1spDHdW23RxKdNg05Kuhc4dn6JP1zXPFCk8H_EHOn380nknTg7gS7Xmh1FYBzQdsNy5ywTfT1oD9reQ89X-RMpIxwveNKAu6gvVi9nYxvDnTxcnGMVgXxBTEqMVtWN0LMiKH1ptrM1uuVsNX_1OSI7A1kPwx1R3sMDmlvtLxekcFu-CHV8fXEnV8cBlhvWm5rPZsy9ZT4CpKh4bjZcI-yMvNMoOK8bBfHCKPZhQ_57sPJQ0jGCPnoIQaY4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+<p class="text-white/80 text-sm font-bold uppercase tracking-widest mb-1">Weekly Inspiration</p>
+<h3 class="text-white text-2xl font-bold">The Mediterranean Harvest Bowl</h3>
+<p class="text-white/70 text-sm">Add all ingredients to list in one tap</p>
+</div>
+<button class="absolute bottom-6 right-6 w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary shadow-xl active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Execution -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-[32px] border-t border-primary/10 bg-white/80 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center px-4 pb-8 pt-4">
+<!-- Shop (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary text-white rounded-full w-14 h-14 scale-110 active:scale-95 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface/40 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">Awards</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface/40 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">diversity_1</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface/40 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">bolt</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface/40 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>
